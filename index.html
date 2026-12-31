@@ -8,7 +8,17 @@
 <div class="cover" id="cover"><div class="envelope-wrap"><div class="seal">C&nbsp;&amp;&nbsp;D</div><p>TOGETHER WITH THEIR FAMILIES</p><h2>Chathuni &amp; Dilina</h2><button class="open-btn" id="open">OPEN INVITATION</button><p style="margin-top:20px">28 JANUARY 2027 · WADDUWA</p></div></div>
 <main class="outer"><article class="invite page-one"><div class="top-flourish">✧ ❧ ✧</div><p class="eyebrow">TOGETHER WITH THEIR FAMILIES<br>CORDIALLY INVITE YOU TO CELEBRATE</p><h1>Chathuni Senarathna</h1><div class="families">Daughter of Mr. Sisira Senarathna<br>&amp; Mrs. Chamila Senarathna</div><div class="amp">&amp;</div><h1>Dilina Karunanayake</h1><div class="families">Son of (Late) Mr. Gamini Karunanayake<br>&amp; Mrs. Chamila Karunanayake</div><div class="rule"><span>❧</span></div><p class="message">Request the pleasure of your company<br>at their wedding</p><div class="footer-ribbon"></div></article><article class="invite page-two"><div class="top-flourish">✧ ❧ ✧</div><p class="eyebrow">THE WEDDING CELEBRATION</p><section class="details"><div class="detail"><div class="symbol">✧</div><strong>28<sup>TH</sup> JANUARY 2027</strong><p>THURSDAY<br>PORUWA CEREMONY<br>STARTS AT 5.30 P.M.</p></div><div class="detail"><div class="symbol">⌖</div><strong>SAFFRON BEACH HOTEL</strong><p>WADDUWA<br>SRI LANKA</p></div></section><div class="presence">We would be honoured by your presence</div><div class="rsvp-title">— RSVP —</div><div class="contacts"><a href="https://wa.me/94763683300">Chathuni · +94 763 683 300</a><a href="https://wa.me/94774756672">Dilina · +94 774 756 672</a></div><div class="footer-ribbon"></div></article>
 <section class="countdown"><div class="count-title">Counting down to our special day</div><div class="clock"><div class="time"><strong id="days">—</strong><span>DAYS</span></div><div class="time"><strong id="hours">—</strong><span>HOURS</span></div><div class="time"><strong id="minutes">—</strong><span>MINUTES</span></div><div class="time"><strong id="seconds">—</strong><span>SECONDS</span></div></div><div class="actions"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Saffron+Beach+Hotel+Wadduwa" target="_blank" rel="noopener">GET DIRECTIONS</a><a class="btn secondary" href="https://wa.me/94763683300?text=Hello%20Chathuni%2C%20I%20would%20like%20to%20RSVP%20for%20your%20wedding." target="_blank" rel="noopener">RSVP ON WHATSAPP</a></div><p class="note">WITH LOVE · CHATHUNI &amp; DILINA</p></section></main>
+<audio id="weddingMusic" loop preload="auto">
+  <source src="./wedding-music.mp3" type="audio/mpeg">
+</audio>
 <script>
-const cover=document.getElementById('cover');document.getElementById('open').addEventListener('click',()=>{cover.classList.add('gone');setTimeout(()=>cover.style.display='none',850)});
+const cover=document.getElementById('cover');
+const music=document.getElementById('weddingMusic');
+document.getElementById('open').addEventListener('click',()=>{
+  cover.classList.add('gone');
+  setTimeout(()=>cover.style.display='none',850);
+  music.volume=0.5;
+  music.play().catch(error=>console.log('Music playback was blocked.',error));
+});
 function tick(){const target=new Date('2027-01-28T17:30:00+05:30').getTime(),diff=target-Date.now();const vals=[Math.max(0,Math.floor(diff/86400000)),Math.max(0,Math.floor(diff/3600000)%24),Math.max(0,Math.floor(diff/60000)%60),Math.max(0,Math.floor(diff/1000)%60)];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
 </script></body></html>
